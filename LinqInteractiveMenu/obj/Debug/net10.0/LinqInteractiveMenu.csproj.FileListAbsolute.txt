@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\bin\Debug\net10.0\LinqInteractiveMenu.exe
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\bin\Debug\net10.0\LinqInteractiveMenu.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\bin\Debug\net10.0\LinqInteractiveMenu.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\bin\Debug\net10.0\LinqInteractiveMenu.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\bin\Debug\net10.0\LinqInteractiveMenu.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\obj\Debug\net10.0\LinqInteractiveMenu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\obj\Debug\net10.0\LinqInteractiveMenu.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\obj\Debug\net10.0\LinqInteractiveMenu.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\obj\Debug\net10.0\LinqInteractiveMenu.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\obj\Debug\net10.0\LinqInteractiveMenu.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\obj\Debug\net10.0\refint\LinqInteractiveMenu.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\obj\Debug\net10.0\LinqInteractiveMenu.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\obj\Debug\net10.0\LinqInteractiveMenu.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqInteractiveMenu\obj\Debug\net10.0\ref\LinqInteractiveMenu.dll

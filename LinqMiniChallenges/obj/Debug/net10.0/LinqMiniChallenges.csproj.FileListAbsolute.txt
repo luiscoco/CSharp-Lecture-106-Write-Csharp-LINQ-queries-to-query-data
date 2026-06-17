@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\bin\Debug\net10.0\LinqMiniChallenges.exe
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\bin\Debug\net10.0\LinqMiniChallenges.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\bin\Debug\net10.0\LinqMiniChallenges.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\bin\Debug\net10.0\LinqMiniChallenges.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\bin\Debug\net10.0\LinqMiniChallenges.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\obj\Debug\net10.0\LinqMiniChallenges.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\obj\Debug\net10.0\LinqMiniChallenges.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\obj\Debug\net10.0\LinqMiniChallenges.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\obj\Debug\net10.0\LinqMiniChallenges.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\obj\Debug\net10.0\LinqMiniChallenges.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\obj\Debug\net10.0\refint\LinqMiniChallenges.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\obj\Debug\net10.0\LinqMiniChallenges.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\obj\Debug\net10.0\LinqMiniChallenges.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqMiniChallenges\obj\Debug\net10.0\ref\LinqMiniChallenges.dll

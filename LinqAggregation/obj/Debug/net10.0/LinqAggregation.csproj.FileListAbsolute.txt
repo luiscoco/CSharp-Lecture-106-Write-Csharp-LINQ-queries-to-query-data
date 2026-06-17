@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\bin\Debug\net10.0\LinqAggregation.exe
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\bin\Debug\net10.0\LinqAggregation.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\bin\Debug\net10.0\LinqAggregation.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\bin\Debug\net10.0\LinqAggregation.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\bin\Debug\net10.0\LinqAggregation.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\obj\Debug\net10.0\LinqAggregation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\obj\Debug\net10.0\LinqAggregation.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\obj\Debug\net10.0\LinqAggregation.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\obj\Debug\net10.0\LinqAggregation.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\obj\Debug\net10.0\LinqAggregation.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\obj\Debug\net10.0\refint\LinqAggregation.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\obj\Debug\net10.0\LinqAggregation.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\obj\Debug\net10.0\LinqAggregation.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqAggregation\obj\Debug\net10.0\ref\LinqAggregation.dll

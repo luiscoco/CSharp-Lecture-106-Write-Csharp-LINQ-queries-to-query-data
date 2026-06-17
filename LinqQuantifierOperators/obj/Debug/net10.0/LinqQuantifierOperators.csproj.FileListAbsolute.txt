@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\bin\Debug\net10.0\LinqQuantifierOperators.exe
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\bin\Debug\net10.0\LinqQuantifierOperators.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\bin\Debug\net10.0\LinqQuantifierOperators.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\bin\Debug\net10.0\LinqQuantifierOperators.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\bin\Debug\net10.0\LinqQuantifierOperators.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\obj\Debug\net10.0\LinqQuantifierOperators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\obj\Debug\net10.0\LinqQuantifierOperators.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\obj\Debug\net10.0\LinqQuantifierOperators.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\obj\Debug\net10.0\LinqQuantifierOperators.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\obj\Debug\net10.0\LinqQuantifierOperators.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\obj\Debug\net10.0\refint\LinqQuantifierOperators.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\obj\Debug\net10.0\LinqQuantifierOperators.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\obj\Debug\net10.0\LinqQuantifierOperators.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqQuantifierOperators\obj\Debug\net10.0\ref\LinqQuantifierOperators.dll

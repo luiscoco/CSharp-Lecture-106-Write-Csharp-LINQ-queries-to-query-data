@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\bin\Debug\net10.0\LinqProductFiltering.exe
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\bin\Debug\net10.0\LinqProductFiltering.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\bin\Debug\net10.0\LinqProductFiltering.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\bin\Debug\net10.0\LinqProductFiltering.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\bin\Debug\net10.0\LinqProductFiltering.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\obj\Debug\net10.0\LinqProductFiltering.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\obj\Debug\net10.0\LinqProductFiltering.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\obj\Debug\net10.0\LinqProductFiltering.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\obj\Debug\net10.0\LinqProductFiltering.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\obj\Debug\net10.0\LinqProductFiltering.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\obj\Debug\net10.0\refint\LinqProductFiltering.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\obj\Debug\net10.0\LinqProductFiltering.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\obj\Debug\net10.0\LinqProductFiltering.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqProductFiltering\obj\Debug\net10.0\ref\LinqProductFiltering.dll

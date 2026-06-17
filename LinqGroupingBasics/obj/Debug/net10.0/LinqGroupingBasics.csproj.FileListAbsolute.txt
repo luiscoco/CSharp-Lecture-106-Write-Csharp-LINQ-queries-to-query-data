@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\bin\Debug\net10.0\LinqGroupingBasics.exe
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\bin\Debug\net10.0\LinqGroupingBasics.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\bin\Debug\net10.0\LinqGroupingBasics.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\bin\Debug\net10.0\LinqGroupingBasics.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\bin\Debug\net10.0\LinqGroupingBasics.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\obj\Debug\net10.0\LinqGroupingBasics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\obj\Debug\net10.0\LinqGroupingBasics.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\obj\Debug\net10.0\LinqGroupingBasics.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\obj\Debug\net10.0\LinqGroupingBasics.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\obj\Debug\net10.0\LinqGroupingBasics.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\obj\Debug\net10.0\refint\LinqGroupingBasics.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\obj\Debug\net10.0\LinqGroupingBasics.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\obj\Debug\net10.0\LinqGroupingBasics.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqGroupingBasics\obj\Debug\net10.0\ref\LinqGroupingBasics.dll

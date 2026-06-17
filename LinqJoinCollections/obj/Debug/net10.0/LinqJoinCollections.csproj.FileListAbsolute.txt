@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\bin\Debug\net10.0\LinqJoinCollections.exe
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\bin\Debug\net10.0\LinqJoinCollections.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\bin\Debug\net10.0\LinqJoinCollections.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\bin\Debug\net10.0\LinqJoinCollections.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\bin\Debug\net10.0\LinqJoinCollections.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\obj\Debug\net10.0\LinqJoinCollections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\obj\Debug\net10.0\LinqJoinCollections.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\obj\Debug\net10.0\LinqJoinCollections.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\obj\Debug\net10.0\LinqJoinCollections.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\obj\Debug\net10.0\LinqJoinCollections.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\obj\Debug\net10.0\refint\LinqJoinCollections.dll
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\obj\Debug\net10.0\LinqJoinCollections.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\obj\Debug\net10.0\LinqJoinCollections.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 106 Write C# LINQ queries to query data\LinqJoinCollections\obj\Debug\net10.0\ref\LinqJoinCollections.dll
